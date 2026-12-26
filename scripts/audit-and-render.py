@@ -376,8 +376,8 @@ def build_presets_html(css: str) -> str:
 html, body {{ margin: 0; padding: 0; width: 1280px; height: 760px; overflow: hidden; background: #11100e; color: #ece6da; font-family: var(--pi-font-sans); }}
 .wrap {{ padding: 24px 28px 22px; display: flex; flex-direction: column; height: 760px; gap: 16px; }}
 .hdr {{ display: flex; align-items: baseline; justify-content: space-between; border-bottom: 1px solid #2b2722; padding-bottom: 10px; }}
-.hdr h1 {{ margin: 0; font-family: var(--pi-font-serif); font-size: 25px; font-weight: 700; color: #faf7f0; letter-spacing: -0.02em; }}
-.hdr .sub {{ font-size: 12.2px; color: #aea494; }}
+.hdr h1 {{ margin: 0; font-family: var(--pi-font-serif); font-size: 22px; font-weight: 700; color: #faf7f0; letter-spacing: -0.02em; white-space: nowrap; }}
+.hdr .sub {{ font-size: 11.4px; color: #aea494; white-space: nowrap; }}
 .grid {{ display: grid; grid-template-columns: repeat(5, 1fr); grid-template-rows: 1fr 1fr; gap: 14px; flex: 1; }}
 .preset-card {{ display: flex; flex-direction: column; background: var(--background-primary); color: var(--text-normal); border-radius: 12px; overflow: hidden; box-shadow: var(--pi-top-highlight), 0 6px 20px rgba(0,0,0,0.28); }}
 .pc-chrome {{ display: flex; align-items: center; gap: 7px; padding: 8px 12px; background: var(--background-secondary); border-bottom: 1px solid var(--divider-color); }}
