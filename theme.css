@@ -54,9 +54,9 @@ settings:
     type: class-toggle
     default: false
   -
-    id: pi-no-ambient-glow
-    title: Disable Desk Lamp Glow (Dark Mode)
-    description: Use flat dark backgrounds without the warm subtle radial wash.
+    id: pi-enable-ambient-glow
+    title: Enable Desk Lamp Glow (Dark Mode)
+    description: Optional subtle warm radial wash in dark mode (off by default).
     type: class-toggle
     default: false
   -
@@ -147,15 +147,15 @@ settings:
     type: class-toggle
     default: false
   -
-    id: pi-no-quote-glyph
-    title: Hide Decorative Quote Marks
-    description: Remove the large translucent serif opening quotation mark on blockquotes.
+    id: pi-enable-quote-glyph
+    title: Show Decorative Quote Marks
+    description: Optional translucent serif opening quotation mark on blockquotes (off by default).
     type: class-toggle
     default: false
   -
-    id: pi-no-ornament-hr
-    title: Plain Horizontal Rules
-    description: Use a simple hairline instead of the centered ✦ editorial ornament.
+    id: pi-enable-ornament-hr
+    title: Ornamental Horizontal Rules
+    description: Optional centered serif fleuron ornament on horizontal rules (off by default).
     type: class-toggle
     default: false
   -
@@ -365,7 +365,7 @@ settings:
 */
 
 /* ============================================================================
- * Paper and Ink v1.1.1 — Archival Editorial Obsidian Theme
+ * Paper and Ink v1.2.0 — Archival Editorial Obsidian Theme
  * Tactile print craft × complete Obsidian 1.5+ core token architecture:
  *   - Full 12-step --color-base-00..100 ramp + 80 mood-calibrated ink pigments
  *   - Whisper-fine cotton paper grain + warm candlelight dark-mode radial wash
@@ -506,7 +506,7 @@ body.pi-cjk-spacing {
   --color-base-100: #1f1b16;
 
   --color-red: #a63c35;    --color-red-rgb: 166, 60, 53;
-  --color-orange: #b25a27; --color-orange-rgb: 178, 90, 39;
+  --color-orange: #9b481b; --color-orange-rgb: 155, 72, 27;
   --color-yellow: #8c681c; --color-yellow-rgb: 140, 104, 28;
   --color-green: #3d6b4e;  --color-green-rgb: 61, 107, 78;
   --color-cyan: #2c6770;   --color-cyan-rgb: 44, 103, 112;
@@ -583,8 +583,8 @@ body.pi-cjk-spacing {
   --pi-glass-bg: color-mix(in srgb, var(--color-base-00) 84%, transparent);
   --pi-enamel-ink: #fffdf9;
   --pi-enamel-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.34), 0 1px 2px rgba(24, 18, 12, 0.16);
-  --shadow-s: 0 1px 1px rgba(31, 24, 16, 0.04), 0 3px 8px rgba(31, 24, 16, 0.045), 0 0 0 1px rgba(31, 24, 16, 0.06);
-  --shadow-l: 0 2px 6px rgba(31, 24, 16, 0.05), 0 10px 26px rgba(31, 24, 16, 0.08), 0 24px 60px rgba(31, 24, 16, 0.10), 0 0 0 1px rgba(31, 24, 16, 0.07);
+  --shadow-s: 0 1px 2px rgba(31, 24, 16, 0.045), 0 0 0 1px rgba(31, 24, 16, 0.065);
+  --shadow-l: 0 8px 24px rgba(31, 24, 16, 0.10), 0 0 0 1px rgba(31, 24, 16, 0.08);
   --input-shadow: inset 0 1px 2px rgba(31, 24, 16, 0.04), 0 0 0 1px var(--color-base-30);
   --pi-card-shadow: var(--pi-top-highlight), var(--shadow-s);
 }
@@ -664,7 +664,7 @@ body.pi-cjk-spacing {
   --hr-color: var(--color-base-35);
   --callout-title-color: inherit;
 
-  --code-background: color-mix(in srgb, var(--color-base-10) 80%, #000000);
+  --code-background: color-mix(in srgb, var(--color-base-10) 86%, var(--color-base-00));
   --code-normal: var(--color-base-100);
   --code-comment: var(--color-base-60);
   --code-keyword: var(--color-red);
@@ -682,14 +682,14 @@ body.pi-cjk-spacing {
   --bases-cards-background: var(--color-base-25);
 
   --pi-paper-grain: var(--pi-paper-grain-dark);
-  --pi-ambient-glow: radial-gradient(900px 560px at 78% -8%, hsla(var(--accent-h), 55%, 52%, 0.065), transparent 62%);
+  --pi-ambient-glow: none;
   --pi-top-highlight: inset 0 1px 0 rgba(255, 248, 236, 0.065);
   --pi-card-bg: var(--color-base-25);
   --pi-glass-bg: color-mix(in srgb, var(--color-base-25) 78%, transparent);
   --pi-enamel-ink: #141311;
   --pi-enamel-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.24), 0 1px 2px rgba(0, 0, 0, 0.38);
-  --shadow-s: 0 1px 2px rgba(0, 0, 0, 0.22), 0 4px 12px rgba(0, 0, 0, 0.18), 0 0 0 1px rgba(255, 248, 236, 0.065);
-  --shadow-l: 0 4px 10px rgba(0, 0, 0, 0.28), 0 16px 36px rgba(0, 0, 0, 0.36), 0 32px 72px rgba(0, 0, 0, 0.42), 0 0 0 1px rgba(255, 248, 236, 0.09);
+  --shadow-s: 0 1px 2px rgba(0, 0, 0, 0.22), 0 0 0 1px rgba(255, 248, 236, 0.065);
+  --shadow-l: 0 10px 28px rgba(0, 0, 0, 0.38), 0 0 0 1px rgba(255, 248, 236, 0.09);
   --input-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.28), 0 0 0 1px var(--color-base-30);
   --pi-card-shadow: var(--pi-top-highlight), var(--shadow-s);
 }
@@ -810,7 +810,7 @@ body.pi-cjk-spacing {
   --accent-h: 217; --accent-s: 68%; --accent-l: 36%;
   --pi-accent-color: #1d4d9a;
   --interactive-accent-hover: #153a76;
-  --color-base-00: #ffffff; --color-base-05: #fcfbf8; --color-base-10: #f3f2ee; --color-base-20: #eceae4;
+  --color-base-00: #fcfcfa; --color-base-05: #f9f8f4; --color-base-10: #f3f2ee; --color-base-20: #eceae4;
   --color-base-25: #e6e3dc; --color-base-30: #dfdcd4; --color-base-35: #ccC8be; --color-base-40: #b5b0a5;
   --color-base-50: #878278; --color-base-60: #636059; --color-base-70: #494742; --color-base-100: #131312;
   --color-red: #9e3535;    --color-red-rgb: 158, 53, 53;
@@ -852,8 +852,8 @@ body:not(.pi-no-paper-grain) .pi-paper-surface {
   background-size: 100% 100%, 180px 180px;
 }
 
-body.pi-no-ambient-glow {
-  --pi-ambient-glow: none;
+.theme-dark.pi-enable-ambient-glow {
+  --pi-ambient-glow: radial-gradient(900px 560px at 78% -8%, hsla(var(--accent-h), 55%, 52%, 0.055), transparent 62%);
 }
 
 body.pi-no-paper-grain {
@@ -928,7 +928,7 @@ body:not(.pi-no-heading-ornament) .inline-title::after {
 
 .markdown-rendered h4, .HyperMD-header-4 { font-size: var(--h4-size); font-weight: var(--h4-weight); }
 .markdown-rendered h5, .HyperMD-header-5 { font-size: var(--h5-size); font-weight: var(--h5-weight); color: var(--text-muted); }
-.markdown-rendered h6, .HyperMD-header-6 { font-size: var(--h6-size); font-weight: var(--h6-weight); text-transform: uppercase; letter-spacing: 0.08em; color: var(--text-faint); }
+.markdown-rendered h6, .HyperMD-header-6 { font-size: var(--h6-size); font-weight: 600; color: var(--text-faint); }
 
 body.pi-heading-accent .markdown-rendered h1,
 body.pi-heading-accent .HyperMD-header-1,
@@ -1020,18 +1020,22 @@ body:not(.pi-proportional-nums) .calendar {
   font-variant-numeric: tabular-nums;
 }
 
-/* Ornamental horizontal rule (transparent center gap over paper grain & glow) */
+/* Clean hairline horizontal rule (serif fleuron opt-in only) */
 .markdown-rendered hr {
   width: 100%;
   border: none;
   height: var(--hr-thickness);
   margin: 1.9em auto;
-  background: linear-gradient(90deg, transparent 0%, var(--hr-color) 16%, var(--hr-color) 46%, transparent 46%, transparent 54%, var(--hr-color) 54%, var(--hr-color) 84%, transparent 100%);
+  background: linear-gradient(90deg, transparent, var(--hr-color) 16%, var(--hr-color) 84%, transparent);
   position: relative;
   overflow: visible;
 }
 
-body:not(.pi-no-ornament-hr) .markdown-rendered hr::after {
+body.pi-enable-ornament-hr .markdown-rendered hr {
+  background: linear-gradient(90deg, transparent 0%, var(--hr-color) 16%, var(--hr-color) 46%, transparent 46%, transparent 54%, var(--hr-color) 54%, var(--hr-color) 84%, transparent 100%);
+}
+
+body.pi-enable-ornament-hr .markdown-rendered hr::after {
   content: "✦";
   position: absolute;
   left: 50%;
@@ -1041,10 +1045,6 @@ body:not(.pi-no-ornament-hr) .markdown-rendered hr::after {
   color: var(--text-faint);
   font-size: 0.72em;
   line-height: 1;
-}
-
-body.pi-no-ornament-hr .markdown-rendered hr {
-  background: linear-gradient(90deg, transparent, var(--hr-color) 18%, var(--hr-color) 82%, transparent);
 }
 
 /* Footnotes */
@@ -1075,11 +1075,11 @@ body.pi-no-ornament-hr .markdown-rendered hr {
   margin: 1.25em 0;
 }
 
-body:not(.pi-no-quote-glyph) .markdown-rendered blockquote {
+body.pi-enable-quote-glyph .markdown-rendered blockquote {
   padding-inline-start: 38px;
 }
 
-body:not(.pi-no-quote-glyph) .markdown-rendered blockquote::before {
+body.pi-enable-quote-glyph .markdown-rendered blockquote::before {
   content: "“";
   position: absolute;
   left: 11px;
@@ -1190,10 +1190,8 @@ body.pi-frameless-code .markdown-rendered pre {
 
 .markdown-rendered thead th {
   color: var(--text-muted);
-  font-size: 0.84em;
+  font-size: 0.86em;
   font-weight: 600;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
   text-align: left;
   padding: 9px 12px;
   border-bottom: 1px solid var(--color-base-35);
@@ -1242,7 +1240,6 @@ body.pi-table-wide .markdown-rendered table,
   font-weight: 650;
   font-size: 0.94em;
   color: rgb(var(--callout-color));
-  letter-spacing: -0.005em;
 }
 
 .callout-icon {
@@ -1260,7 +1257,7 @@ body.pi-table-wide .markdown-rendered table,
 body.pi-callout-rule .callout {
   border-inline-start: 3px solid rgb(var(--callout-color));
   border-radius: 0 var(--callout-radius) var(--callout-radius) 0;
-  background: linear-gradient(90deg, rgba(var(--callout-color), 0.09), transparent 88%);
+  background: rgba(var(--callout-color), 0.055);
   box-shadow: none;
 }
 
@@ -1589,17 +1586,16 @@ body:not(.pi-default-scrollbars) ::-webkit-scrollbar-thumb:hover {
   padding: 1px 7px;
 }
 
-.kanban-plugin__board { background-color: var(--background-primary-alt); border-radius: var(--radius-l); }
+.kanban-plugin__board { background-color: transparent; }
 .kanban-plugin__lane {
-  background-color: color-mix(in srgb, var(--background-secondary) 82%, transparent);
+  background-color: var(--background-secondary);
   border: none;
-  box-shadow: inset 0 0 0 1px var(--divider-color);
   border-radius: var(--radius-l);
 }
 .kanban-plugin__item-content-wrapper {
   background-color: var(--pi-card-bg);
-  border: none;
-  box-shadow: var(--pi-card-shadow);
+  border: 1px solid var(--divider-color);
+  box-shadow: var(--shadow-s);
   border-radius: var(--radius-m);
 }
 
@@ -1641,8 +1637,8 @@ body:not(.pi-default-focus) :focus-visible {
   .workspace-split.mod-right-split,
   .status-bar { display: none; }
   body, .markdown-reading-view, .markdown-source-view.mod-cm6 {
-    background-color: #ffffff;
+    background-color: var(--color-base-00);
     background-image: none;
-    color: #111110;
+    color: var(--color-base-100);
   }
 }

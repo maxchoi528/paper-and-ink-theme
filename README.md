@@ -5,13 +5,13 @@
 **An archival editorial theme for Obsidian.**  
 Warm cotton paper, calm charcoal depth, 5 master-calibrated dual-mode presets, and print-grade typography.
 
-[![Version](https://img.shields.io/badge/version-1.1.1-a84a2d?style=flat-square)](https://github.com/maxchoi528/paper-and-ink-theme/releases/tag/1.1.1)
+[![Version](https://img.shields.io/badge/version-1.2.0-a84a2d?style=flat-square)](https://github.com/maxchoi528/paper-and-ink-theme/releases/tag/1.2.0)
 [![Obsidian](https://img.shields.io/badge/Obsidian-1.5%2B-3a352f?style=flat-square)](https://obsidian.md/)
 [![Modes](https://img.shields.io/badge/modes-Light%20%26%20Dark-3d6b4e?style=flat-square)](#color-presets)
 [![Style Settings](https://img.shields.io/badge/Style%20Settings-38%20controls-355883?style=flat-square)](#customization)
 [![License](https://img.shields.io/badge/license-MIT-574f45?style=flat-square)](LICENSE)
 
-[Preview](#preview) · [Presets](#color-presets) · [Installation](#installation) · [Customization](#customization) · [Checkboxes](#extended-checkboxes) · [Plugins](#plugin-compatibility) · [Accessibility](#accessibility--contrast)
+[Preview](#preview) | [Presets](#color-presets) | [Installation](#installation) | [Customization](#customization) | [Checkboxes](#extended-checkboxes) | [Plugins](#plugin-compatibility) | [Accessibility](#accessibility--contrast)
 
 <br>
 
@@ -26,7 +26,7 @@ Warm cotton paper, calm charcoal depth, 5 master-calibrated dual-mode presets, a
 - **Archival Book × Modern Depth** — Whisper-fine cotton fiber grain on light pages, subtle warm desk-lamp radial glow in dark mode, 4-layer ambient shadows, inner top hairlines, and frosted-glass overlays for modals, menus, and the command palette.
 - **Full Obsidian Core Coverage** — Implements all **52/52** core design tokens (`--color-base-00..100`, shadows, dividers, tabs, syntax colors, rules, and Bases) so settings dialogs, Quick Switcher, and sidebars match seamlessly.
 - **5 Bespoke Dual-Mode Presets** — `Paper`, `Vellum`, `Sage`, `Slate`, and `Ink`, each with its own **8 low-saturation ink pigments** (80 unique colors total) and matching code syntax palette.
-- **Print-Grade Typography** — Cross-platform serif headings (`Charter` / `Source Serif 4` / `Noto Serif` / `Georgia`) paired with clean sans prose, optical sizing, ligatures, `text-wrap: balance`, optional Drop Cap, serif `“` quote marks, transparent `✦` horizontal rules, and magazine three-line tables.
+- **Print-Grade Typography** — Cross-platform serif headings (`Charter` / `Source Serif 4` / `Noto Serif` / `Georgia`) paired with clean sans prose, optical sizing, ligatures, `text-wrap: balance`, magazine three-line tables, and optional Drop Cap, quote marks, and ornamental rules in Style Settings.
 - **Pure, Fast, Zero-Debt CSS** — `63.2 KB`, `0` `!important`, `0` `@import`, `0` external requests inside `theme.css`, and single-source `mask-image` SVG task icons.
 
 | Metric | Paper and Ink v1.1.1 | Notes |
@@ -44,7 +44,7 @@ Warm cotton paper, calm charcoal depth, 5 master-calibrated dual-mode presets, a
 
 ### Editorial Prose, Syntax Highlighting & Frosted Glass Overlays
 
-Drop caps, quiet highlighter ink, oversized translucent serif quote marks, transparent `✦` dividers, full multi-token syntax highlighting, and frosted `backdrop-filter: blur(18px)` Quick Switcher overlays.
+Drop caps, quiet highlighter ink, clean flat-tint left rules, multi-token syntax highlighting, and restrained `backdrop-filter: blur(18px)` Quick Switcher overlays. Ambient dark-mode desk lamp glow, quote flourishes, and fleuron rules are all off by default (opt-in inside Style Settings).
 
 ![Paper and Ink Editorial Prose and Glass Overlays](docs/overlays-and-editorial.png)
 
@@ -100,7 +100,7 @@ With **Style Settings** enabled, **38 curated controls** are organized into 7 cl
 | --- | --- |
 | **Color Palette & Accents** | 5 presets, custom accent hex override (light & dark), link underline toggle |
 | **Paper Craft & Atmosphere** | Cotton fiber grain, dark-mode desk-lamp glow, frosted-glass overlays |
-| **Typography & Editorial Rhythm** | Heading & body font style, heading scale, line width, line height, tinted headings, relaxed CJK spacing, Drop Cap, title accent rule, quote marks, `✦` rules |
+| **Typography & Editorial Rhythm** | Heading & body font style, heading scale, line width, line height, tinted headings, relaxed CJK spacing, Drop Cap, title accent rule, optional quote marks, optional fleuron rules |
 | **Components & Reading Craft** | Callout style (Soft / Left Rule / Outlined), blockquote style, table style (Three-Line / Striped / Wide), checkbox aesthetic (Enamel / Ink Outline), tags, code block frame |
 | **Cards & Dataview Grids** | Default column count (`auto`, 2, 3, 4) and corner radius |
 | **Workspace Chrome & Focus** | Tab bar style (Paper / Underline), sidebar density, thin scrollbars, Properties card, active-line highlight, folder contrast |
