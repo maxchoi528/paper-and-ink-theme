@@ -164,3 +164,4 @@ Headings default to a cross-platform serif stack (`Charter`, `Source Serif 4`, `
 
 - Issues, preset suggestions, and pull requests are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md).
 - Released under the [MIT License](LICENSE).
+- Optional support: [Buy Max a coffee on Ko-fi](https://ko-fi.com/hearthcraft).
