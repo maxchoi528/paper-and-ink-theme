@@ -230,7 +230,7 @@ def workspace_pane_html(mode: str, preset: str, label: str, stats: dict) -> str:
         <div class="nav-folder-title">▾ 01 Essays</div>
         <div class="nav-file-title is-active">Design Systems &amp; Paper</div>
         <div class="nav-file-title">Typographic Rhythm</div>
-        <div class="nav-file-title">阅读笔记 · 秩序与留白</div>
+        <div class="nav-file-title">Reading Notes · Rhythm</div>
       </div>
       <div class="nav-folder">
         <div class="nav-folder-title">▾ 02 Atlas</div>
@@ -254,14 +254,14 @@ def workspace_pane_html(mode: str, preset: str, label: str, stats: dict) -> str:
       <div class="pi-mode-badge">{label}</div>
     </div>
     <div class="pi-doc pi-paper-surface markdown-rendered">
-      <div class="inline-title">设计系统与棉纸阅读 · Paper</div>
+      <div class="inline-title">Design Systems &amp; Archival Paper</div>
       <div class="metadata-container">
         <div class="meta-row"><span class="meta-k">updated</span><span class="meta-v">2026-12-26</span></div>
         <div class="meta-row"><span class="meta-k">status</span><span class="meta-v">evergreen · <mark>v1.1.0</mark></span></div>
         <div class="meta-row"><span class="meta-k">tags</span><span class="meta-v"><a class="tag">#typography</a> <a class="tag">#editorial</a> <a class="tag">#pkm</a></span></div>
       </div>
       <h2>Why Warm Surfaces Feel Effortless</h2>
-      <p>Long-form thinking deserves calm depth rather than flat glare. Harmonious serif headings paired with crisp prose and <a class="internal-link">semantic base ramps</a> — 中英文混排同样温润而克制 — keep extended sessions quiet and luminous.</p>
+      <p>Long-form thinking deserves calm depth rather than flat glare. Print-grade serif headings paired with crisp prose and <a class="internal-link">semantic base ramps</a> — balanced measure and generous breathing room — keep extended sessions quiet and luminous.</p>
       <blockquote><p>Good typography is like a well-lit room: you notice the warmth before you notice the fixture.</p></blockquote>
       <div class="callout" style="--callout-color: var(--color-blue-rgb);">
         <div class="callout-title"><span class="callout-icon">{NOTE_ICON_SVG}</span><span>Note · Editorial Craft</span></div>
@@ -361,8 +361,8 @@ def build_presets_html(css: str) -> str:
 <div class="preset-card theme-{mode} pi-scheme-{slug}">
   <div class="pc-chrome"><span class="pc-dot"></span><span class="pc-name">{name}</span><span class="pc-mode">{mode.upper()}</span></div>
   <div class="pc-body pi-paper-surface markdown-rendered">
-    <div class="pc-title">静谧的工艺 · Craft</div>
-    <p class="pc-prose">Harmonious inks for writing, <a class="internal-link">linked notes</a>, and 中英文混排。</p>
+    <div class="pc-title">The Quiet Craft</div>
+    <p class="pc-prose">Harmonious inks for writing, <a class="internal-link">linked notes</a>, and calm reading.</p>
     <div class="pc-tags"><a class="tag">#reading</a><a class="tag">#{slug}</a></div>
     <pre class="pc-code"><code><span class="token keyword">const</span> ink = <span class="token string">"{slug}"</span>;</code></pre>
     <div class="pc-meta">{mood}</div>
@@ -423,7 +423,7 @@ def build_components_html(css: str, stats: dict) -> str:
             items.append(f'<li class="{cls}" data-task="{sym}"><input type="checkbox" class="task-list-item-checkbox"{chk}><span><code>[{sym}]</code> {desc}</span></li>')
         return '<ul class="task-grid">' + "".join(items) + "</ul>"
 
-    def col_html(mode: str, heading: str, badge: str, tbl_html: str, cjk_text: str) -> str:
+    def col_html(mode: str, heading: str, badge: str, tbl_html: str, note_text: str) -> str:
         return f"""
   <div class="col {'dark' if mode == 'dark' else ''} pi-paper-surface theme-{mode} pi-scheme-paper pi-table-striped markdown-rendered">
     <div class="top-row"><h1>{heading}</h1><span class="pill">{badge}</span></div>
@@ -457,7 +457,7 @@ def build_components_html(css: str, stats: dict) -> str:
         </div>
       </div>
     </div>
-    <div class="cjk-sample">{cjk_text}</div>
+    <div class="craft-note">{note_text}</div>
   </div>"""
 
     tbl_l = f"""<table><thead><tr><th>Metric</th><th>Paper &amp; Ink v1.1</th><th>Top 50 Median</th></tr></thead><tbody>
@@ -505,11 +505,11 @@ html, body {{ margin: 0; padding: 0; width: 1280px; height: 800px; overflow: hid
 .tbl-wrap table {{ width: 100%; margin: 0; font-size: 10.2px; }}
 .tbl-wrap thead th {{ font-size: 9px; padding: 4px 9px; }}
 .tbl-wrap td {{ padding: 4px 9px; }}
-.cjk-sample {{ margin-top: auto; padding: 8px 12px; background: color-mix(in srgb, var(--background-primary-alt) 72%, transparent); border-inline-start: 2.5px solid var(--interactive-accent); border-radius: 0 var(--radius-m) var(--radius-m) 0; font-size: 10.3px; line-height: 1.5; color: var(--text-normal); }}
+.craft-note {{ margin-top: auto; padding: 8px 12px; background: color-mix(in srgb, var(--background-primary-alt) 72%, transparent); border-inline-start: 2.5px solid var(--interactive-accent); border-radius: 0 var(--radius-m) var(--radius-m) 0; font-size: 10.3px; line-height: 1.5; color: var(--text-normal); }}
 </style></head>
 <body><div class="canvas">
-{col_html("light", "Components Showcase", "LIGHT · PAPER", tbl_l, "<strong>中英文同源衬线：</strong>标题自动匹配 <code>Noto Serif CJK SC</code> / <code>Songti SC</code>，正文搭配清爽无衬线与等宽数字，附带可开关的棉纸微噪点与 <code>pi-checkbox-ink</code> 素墨线框模式。")}
-{col_html("dark", "Dark Mode Parity", "DARK · PAPER", tbl_d, "<strong>台灯暖墨暗色：</strong>深暖炭灰叠层叠加极轻暖色径向光晕，80 枚低饱和专属墨色确保夜间阅读与珐琅印章复选框同样柔润清晰 — zero harsh neon.")}
+{col_html("light", "Components Showcase", "LIGHT · PAPER", tbl_l, "<strong>Editorial Craft:</strong> Serif headings (<code>Charter</code> / <code>Noto Serif</code>) paired with clean sans prose, <code>tabular-nums</code>, cotton fiber grain, and optional <code>pi-checkbox-ink</code> outline mode.")}
+{col_html("dark", "Dark Mode Parity", "DARK · PAPER", tbl_d, "<strong>Dark Lamp Comfort:</strong> Layered warm charcoal surfaces with a whisper-soft radial glow and 80 muted preset pigments keep night sessions calm and legible — zero harsh neon.")}
 </div></body></html>"""
 
 
@@ -532,7 +532,7 @@ def build_overlays_html(css: str) -> str:
         <div class="prompt-list">
           <div class="suggestion-item is-selected"><span>Design Systems &amp; Archival Paper</span><span class="s-meta">01 Essays</span></div>
           <div class="suggestion-item"><span>Reading Ledger 2026</span><span class="s-meta">02 Atlas</span></div>
-          <div class="suggestion-item"><span>风格指南 · 中英文排版笔记</span><span class="s-meta">01 Essays</span></div>
+          <div class="suggestion-item"><span>Style Guide · Editorial Notes</span><span class="s-meta">01 Essays</span></div>
         </div>
       </div>
     </div>

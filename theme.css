@@ -74,12 +74,12 @@ settings:
   -
     id: pi-heading-font-style
     title: Heading Font Style (H1–H2 & Title)
-    description: Harmonious Latin + CJK serif by default; switch anytime.
+    description: Editorial serif by default; switch anytime.
     type: class-select
     allowEmpty: false
     default: pi-headings-serif
     options:
-      - label: Editorial Serif (Latin + CJK)
+      - label: Editorial Serif
         value: pi-headings-serif
       - label: Modern Sans
         value: pi-headings-sans
@@ -92,7 +92,7 @@ settings:
     allowEmpty: false
     default: pi-body-sans
     options:
-      - label: Clean Sans (Latin + CJK)
+      - label: Clean Sans
         value: pi-body-sans
       - label: Archival Serif (Book Mode)
         value: pi-body-serif
@@ -129,9 +129,9 @@ settings:
     type: class-toggle
     default: false
   -
-    id: pi-cjk-spacing
-    title: CJK Relaxed Line Spacing
-    description: Slightly taller leading for dense Chinese/Japanese/Korean prose.
+    id: pi-relaxed-spacing
+    title: Relaxed Reading Spacing
+    description: Slightly taller leading and gentle tracking for long-form essays.
     type: class-toggle
     default: false
   -
@@ -370,7 +370,7 @@ settings:
  *   - Full 12-step --color-base-00..100 ramp + 80 mood-calibrated ink pigments
  *   - Whisper-fine cotton paper grain + warm candlelight dark-mode radial wash
  *   - 4-layer ambient shadows, inner top specular hairlines, frosted glass overlays
- *   - Harmonious Latin + CJK serif pairing, optical sizing, ligatures, text-wrap
+ *   - Print-grade serif headings, optical sizing, ligatures, text-wrap
  *   - Magazine three-line tables, serif blockquote marks, ✦ rules, code syntax theme
  *   - 15 mask-image enamel-stamp (or ink-outline) checkboxes, zero duplicate SVGs
  *   - Zero external URLs, zero @import, zero !important debt
@@ -378,9 +378,9 @@ settings:
 
 /* --- 1. Structural Design Tokens & Typography --- */
 body {
-  --pi-font-serif: "Charter", "Source Serif 4", "Iowan Old Style", "Palatino Linotype", "Noto Serif", "Sitka Text", "Constantia", Georgia, "Noto Serif CJK SC", "LXGW WenKai", "Songti SC", "Hiragino Mincho ProN", serif;
-  --pi-font-sans: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI Variable Text", "Segoe UI", Roboto, "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
-  --pi-font-mono: ui-monospace, "SF Mono", "JetBrains Mono", "Cascadia Code", Menlo, Monaco, Consolas, "Sarasa Mono SC", monospace;
+  --pi-font-serif: "Charter", "Source Serif 4", "Iowan Old Style", "Palatino Linotype", "Noto Serif", "Sitka Text", "Constantia", Georgia, serif;
+  --pi-font-sans: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI Variable Text", "Segoe UI", Roboto, sans-serif;
+  --pi-font-mono: ui-monospace, "SF Mono", "JetBrains Mono", "Cascadia Code", Menlo, Monaco, Consolas, monospace;
 
   --font-text-theme: var(--pi-font-sans);
   --font-interface-theme: var(--pi-font-sans);
@@ -478,8 +478,8 @@ body {
 body.pi-headings-sans { --pi-heading-font: var(--pi-font-sans); }
 body.pi-headings-mono { --pi-heading-font: var(--pi-font-mono); }
 body.pi-body-serif { --font-text-theme: var(--pi-font-serif); }
-body.pi-cjk-spacing {
-  --line-height-normal: calc(var(--pi-line-height, 1.66) + 0.17);
+body.pi-relaxed-spacing {
+  --line-height-normal: calc(var(--pi-line-height, 1.66) + 0.16);
   letter-spacing: 0.012em;
 }
 
