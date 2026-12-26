@@ -1,21 +1,25 @@
-# Paper & Ink — Archival Reading Theme for Obsidian
+# Paper & Ink — Archival Editorial Theme for Obsidian
 
 ![Paper & Ink Light and Dark Showcase](screenshot.png)
 
-A calm, zero-bloat **warm paper & charcoal ink** theme for Obsidian — engineered directly from quantified source-code analysis of the **Top 50 most-downloaded Obsidian community themes**.
+A tactile **archival book × modern depth** theme for Obsidian — full **52/52 Obsidian core token coverage**, 5 master-calibrated dual-mode palettes (**80 unique low-saturation ink pigments**), whisper-fine cotton paper grain, frosted-glass overlays, and harmonious Latin + CJK serif typography.
 
-- **5 Curated Dual-Mode Presets**: `Paper` (default warm archival), `Vellum` (aged parchment), `Sage` (botanical calm), `Slate` (architectural cool), and `Ink` (high-contrast studio).
-- **Editorial Typography (Latin + CJK)**: Serif headings (`H1–H2` + inline title) paired with crisp modern sans body/UI, monospace code, and `tabular-nums` alignment across tables, Properties, and calendars.
-- **Zero Debt & Offline Pure**: Zero external URLs, zero `@import`, zero `!important`, pure inline SVG task icons, full `:focus-visible` keyboard rings, and `@media (prefers-reduced-motion: reduce)`.
-- **Full Power-User Compatibility**: Built-in `Style Settings` (~30 curated controls), `cards` / `list-cards` Dataview grids, 13 extended checkbox glyphs (`! ? / - > < * i I b l $ S`), Callouts, Properties, Canvas, Graph, Kanban, Calendar, Excalidraw, and comfortable `.is-mobile` touch targets.
+- **5 Bespoke Dual-Mode Presets**: `Paper` (cotton warm archival), `Vellum` (brightened parchment & wax burgundy), `Sage` (botanical washi), `Slate` (Swiss architectural drafting), and `Ink` (gallery print rag) — each with its own 8-ink harmony & code syntax palette.
+- **Print-Grade Typography (Latin + CJK)**: Cross-platform harmonious serif headings (`Charter` / `Source Serif 4` / `Noto Serif` + `Noto Serif CJK SC` / `LXGW WenKai` / `Songti SC`), optical sizing, ligatures, `text-wrap: balance`, optional Drop Cap, serif opening `“` quote marks, `✦` ornamental rules, magazine three-line tables, and dimmed Live Preview syntax markers.
+- **Zero Debt & Offline Pure**: Zero external URLs, zero `@import`, zero `!important`, single-source `mask-image` enamel-stamp (or monochrome ink outline) task icons, frosted-glass `.prompt` / `.modal` / `.menu` overlays, full `:focus-visible` rings, and `@media (prefers-reduced-motion: reduce)`.
+- **Full Power-User Compatibility**: Built-in `Style Settings` (**38 curated controls**), `cards` / `list-cards` Dataview grids, 15 task checkbox states (`  x ! ? / - > < * i I b l $ S`), Callouts, Properties, Bases, Canvas, Graph, Kanban, Calendar, Excalidraw, and comfortable `.is-mobile` touch targets.
 
-## 5 Dual-Mode Color Presets
+## 5 Master-Calibrated Color Presets
 
 ![Paper & Ink 5 Color Presets Gallery](docs/presets-gallery.png)
 
-## Built-In Components & Extended Checkboxes
+## Built-In Components & Enamel-Stamp Checkboxes
 
 ![Paper & Ink Components Showcase](docs/components-showcase.png)
+
+## Frosted Glass Overlays, Editorial Prose & Syntax Highlighting
+
+![Paper & Ink Overlays and Editorial Showcase](docs/overlays-and-editorial.png)
 
 ### Helper `cssclasses`
 - `cards` / `list-cards` — Responsive card grids for Dataview tables and bullet lists (`cards-cols-2`, `cards-cols-3`).
