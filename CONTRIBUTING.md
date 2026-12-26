@@ -1,4 +1,4 @@
-# Contributing to Paper & Ink
+# Contributing to Paper and Ink
 
 Thanks for contributing!
 

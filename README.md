@@ -1,11 +1,11 @@
 <div align="center">
 
-# Paper & Ink
+# Paper and Ink
 
 **An archival editorial theme for Obsidian.**  
 Warm cotton paper, calm charcoal depth, 5 master-calibrated dual-mode presets, and print-grade typography.
 
-[![Version](https://img.shields.io/badge/version-1.1.0-a84a2d?style=flat-square)](https://github.com/maxchoi528/paper-and-ink-theme/releases/tag/1.1.0)
+[![Version](https://img.shields.io/badge/version-1.1.1-a84a2d?style=flat-square)](https://github.com/maxchoi528/paper-and-ink-theme/releases/tag/1.1.1)
 [![Obsidian](https://img.shields.io/badge/Obsidian-1.5%2B-3a352f?style=flat-square)](https://obsidian.md/)
 [![Modes](https://img.shields.io/badge/modes-Light%20%26%20Dark-3d6b4e?style=flat-square)](#color-presets)
 [![Style Settings](https://img.shields.io/badge/Style%20Settings-38%20controls-355883?style=flat-square)](#customization)
@@ -15,7 +15,7 @@ Warm cotton paper, calm charcoal depth, 5 master-calibrated dual-mode presets, a
 
 <br>
 
-![Paper & Ink Light and Dark Workspace](screenshot.png)
+![Paper and Ink Light and Dark Workspace](screenshot.png)
 
 </div>
 
@@ -29,7 +29,7 @@ Warm cotton paper, calm charcoal depth, 5 master-calibrated dual-mode presets, a
 - **Print-Grade Typography** — Cross-platform serif headings (`Charter` / `Source Serif 4` / `Noto Serif` / `Georgia`) paired with clean sans prose, optical sizing, ligatures, `text-wrap: balance`, optional Drop Cap, serif `“` quote marks, transparent `✦` horizontal rules, and magazine three-line tables.
 - **Pure, Fast, Zero-Debt CSS** — `63.2 KB`, `0` `!important`, `0` `@import`, `0` external requests inside `theme.css`, and single-source `mask-image` SVG task icons.
 
-| Metric | Paper & Ink v1.1.0 | Notes |
+| Metric | Paper and Ink v1.1.1 | Notes |
 | --- | ---: | --- |
 | Core Obsidian Tokens | **52 / 52** | Full `--color-base-00..100`, shadows, tabs, Bases & syntax |
 | Unique CSS Variables | **183** | Clean semantic token hierarchy |
@@ -46,13 +46,13 @@ Warm cotton paper, calm charcoal depth, 5 master-calibrated dual-mode presets, a
 
 Drop caps, quiet highlighter ink, oversized translucent serif quote marks, transparent `✦` dividers, full multi-token syntax highlighting, and frosted `backdrop-filter: blur(18px)` Quick Switcher overlays.
 
-![Paper & Ink Editorial Prose and Glass Overlays](docs/overlays-and-editorial.png)
+![Paper and Ink Editorial Prose and Glass Overlays](docs/overlays-and-editorial.png)
 
 ### Built-In Components & 15 Enamel-Stamp Checkboxes
 
 Single-source `mask-image` checkboxes, 3 callout styles with tinted icons, elevated `cards` grids, magazine three-line striped tables with `tabular-nums`, and cohesive Kanban and Calendar styling.
 
-![Paper & Ink Components Showcase](docs/components-showcase.png)
+![Paper and Ink Components Showcase](docs/components-showcase.png)
 
 ---
 
@@ -60,7 +60,7 @@ Single-source `mask-image` checkboxes, 3 callout styles with tinted icons, eleva
 
 Switch presets instantly via the **Style Settings** plugin. Every preset includes independent Light and Dark base ramps, 8 mood-calibrated semantic inks, and a matching code syntax theme.
 
-![Paper & Ink 5 Master-Calibrated Presets Gallery](docs/presets-gallery.png)
+![Paper and Ink 5 Master-Calibrated Presets Gallery](docs/presets-gallery.png)
 
 | Preset | Mood | Light Accent | Dark Accent | Normal Text Contrast (L / D) |
 | --- | --- | --- | --- | ---: |
@@ -75,18 +75,18 @@ Switch presets instantly via the **Style Settings** plugin. Every preset include
 ## Installation
 
 1. In Obsidian, open **Settings → Appearance → Themes → Manage**.
-2. Search for **Paper & Ink**, click **Install and use**.
+2. Search for **Paper and Ink**, click **Install and use**.
 3. *(Recommended)* Install [**Style Settings**](obsidian://show-plugin?id=obsidian-style-settings) to switch presets, customize accents, typography, atmosphere, callouts, and checkbox styles.
 
 > [!TIP]
-> Paper & Ink looks complete right out of the box even **without** Style Settings installed—underlined wikilinks, framed syntax-highlighted code blocks, cotton paper grain, frosted modals, pill tags, magazine three-line tables, 15 custom checkboxes, and focus rings are all enabled by default.
+> Paper and Ink looks complete right out of the box even **without** Style Settings installed—underlined wikilinks, framed syntax-highlighted code blocks, cotton paper grain, frosted modals, pill tags, magazine three-line tables, 15 custom checkboxes, and focus rings are all enabled by default.
 
 <details>
 <summary><strong>Manual Installation</strong></summary>
 
 1. Download `theme.css` and `manifest.json` from the [latest release](https://github.com/maxchoi528/paper-and-ink-theme/releases/latest).
-2. Place both files inside `<your-vault>/.obsidian/themes/Paper & Ink/`.
-3. Restart Obsidian or reload themes, then select **Paper & Ink** under **Settings → Appearance → Themes**.
+2. Place both files inside `<your-vault>/.obsidian/themes/Paper and Ink/`.
+3. Restart Obsidian or reload themes, then select **Paper and Ink** under **Settings → Appearance → Themes**.
 
 </details>
 

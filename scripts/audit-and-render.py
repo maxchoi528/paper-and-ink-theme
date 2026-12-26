@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Static structural audit, 52-token Obsidian core check, 80-pigment WCAG check,
-and Playwright showcase renderer for Paper & Ink v1.1.0."""
+and Playwright showcase renderer for Paper and Ink v1.1.1."""
 
 from __future__ import annotations
 
@@ -132,7 +132,7 @@ def run_audit() -> tuple[int, dict]:
         "core_hit": len(core_present), "ss_controls": ss_controls, "borders": borders, "shadows": shadows,
     })
 
-    print("=== PAPER & INK v1.1.0 STATIC AUDIT ===")
+    print("=== PAPER AND INK v1.1.1 STATIC AUDIT ===")
     print(f"Size: {kb:.1f} KB | Lines: {lines} | Unique CSS vars: {len(all_vars)}")
     print(f"Obsidian Core Tokens: {len(core_present)}/{len(CORE_TOKENS)} | Missing: {core_missing}")
     print(f"Style Settings controls: {ss_controls} (headings: {ss_headings})")
@@ -257,7 +257,7 @@ def workspace_pane_html(mode: str, preset: str, label: str, stats: dict) -> str:
       <div class="inline-title">Design Systems &amp; Archival Paper</div>
       <div class="metadata-container">
         <div class="meta-row"><span class="meta-k">updated</span><span class="meta-v">2026-12-26</span></div>
-        <div class="meta-row"><span class="meta-k">status</span><span class="meta-v">evergreen · <mark>v1.1.0</mark></span></div>
+        <div class="meta-row"><span class="meta-k">status</span><span class="meta-v">evergreen · <mark>v1.1.1</mark></span></div>
         <div class="meta-row"><span class="meta-k">tags</span><span class="meta-v"><a class="tag">#typography</a> <a class="tag">#editorial</a> <a class="tag">#pkm</a></span></div>
       </div>
       <h2>Why Warm Surfaces Feel Effortless</h2>
@@ -283,7 +283,7 @@ def workspace_pane_html(mode: str, preset: str, label: str, stats: dict) -> str:
       <pre><code><span class="token comment">/* Editorial token harmony */</span>
 <span class="token selector">.theme-light</span> {{ <span class="token property">--accent-h</span><span class="token operator">:</span> <span class="token number">14</span>; <span class="token property">--code-string</span><span class="token operator">:</span> <span class="token string">"sage-ink"</span>; }}</code></pre>
     </div>
-    <div class="status-bar"><span>248 words · 4 backlinks</span><span>Paper &amp; Ink · v1.1.0</span></div>
+    <div class="status-bar"><span>248 words · 4 backlinks</span><span>Paper and Ink · v1.1.1</span></div>
   </div>
 </div>"""
 
@@ -397,7 +397,7 @@ html, body {{ margin: 0; padding: 0; width: 1280px; height: 760px; overflow: hid
 </style></head>
 <body><div class="wrap">
   <div class="hdr">
-    <h1>Paper &amp; Ink — 5 Master-Calibrated Presets</h1>
+    <h1>Paper and Ink — 5 Master-Calibrated Presets</h1>
     <span class="sub">80 unique low-saturation ink pigments · Dedicated syntax themes · Verified AAA body &amp; AA accents across all 10 modes</span>
   </div>
   <div class="grid">{''.join(cards)}</div>
@@ -447,7 +447,7 @@ def build_components_html(css: str, stats: dict) -> str:
     <div class="plugin-row">
       <div class="kanban-plugin__board">
         <div class="kanban-plugin__lane"><div class="lane-h">Drafting</div><div class="kanban-plugin__item-content-wrapper">Cotton grain</div><div class="kanban-plugin__item-content-wrapper">Glass modals</div></div>
-        <div class="kanban-plugin__lane"><div class="lane-h">Shipped</div><div class="kanban-plugin__item-content-wrapper">52/52 tokens</div><div class="kanban-plugin__item-content-wrapper">v1.1.0 release</div></div>
+        <div class="kanban-plugin__lane"><div class="lane-h">Shipped</div><div class="kanban-plugin__item-content-wrapper">52/52 tokens</div><div class="kanban-plugin__item-content-wrapper">v1.1.1 release</div></div>
       </div>
       <div class="cal-box calendar">
         <div class="cal-title">December 2026</div>
@@ -460,7 +460,7 @@ def build_components_html(css: str, stats: dict) -> str:
     <div class="craft-note">{note_text}</div>
   </div>"""
 
-    tbl_l = f"""<table><thead><tr><th>Metric</th><th>Paper &amp; Ink v1.1</th><th>Top 50 Median</th></tr></thead><tbody>
+    tbl_l = f"""<table><thead><tr><th>Metric</th><th>Paper and Ink v1.1</th><th>Top 50 Median</th></tr></thead><tbody>
       <tr><td>Obsidian Core Tokens</td><td>{stats['core_hit']} / 52 (was 1)</td><td>Varies</td></tr>
       <tr><td>Theme Size / !important</td><td>{stats['kb']:.1f} KB / {stats['important']}</td><td>121.1 KB / 24</td></tr>
       <tr><td>Style Settings Controls</td><td>{stats['ss_controls']} curated</td><td>67</td></tr>
